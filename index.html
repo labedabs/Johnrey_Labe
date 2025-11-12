@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+  <div class="main-container">
+
+    <div class="header">
+      <nav class="navbar">
+        <a href="#" class="active">MY PORTFOLIO</a>
+        <a href="#">CONTACT US</a>
+        <a href="#">ABOUT</a>
+        <a href="#">HOME</a>
+      </nav>
+    </div>
+
+    <div class="intro">
+      <div class="image-section">
+        <img src="profile.jpg" alt="Johnrey">
+      </div>
+      <div class="text-section">
+        <h1>Hi! I'm <span>JOHNREY LABE</span></h1>
+        <p>As an IT student, every line of code is a step closer to transforming the future.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('.navbar').classList.toggle('show');
+    }
+  </script>
+</body>
+</html>
