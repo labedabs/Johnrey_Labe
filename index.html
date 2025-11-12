@@ -7,20 +7,21 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
+  <!-- Menu Toggle Button (appears on mobile) -->
   <button class="menu-toggle" onclick="toggleMenu()">☰</button>
 
   <div class="main-container">
-
+    <!-- Header + Navigation -->
     <div class="header">
       <nav class="navbar">
         <a href="#" class="active">MY PORTFOLIO</a>
-        <a href="#">CONTACT US</a>
-        <a href="#">ABOUT</a>
-        <a href="#">HOME</a>
+        <a href="contact.html">CONTACT US</a>
+        <a href="about.html">ABOUT</a>
+        <a href="index.html">HOME</a>
       </nav>
     </div>
 
+    <!-- Introduction Section -->
     <div class="intro">
       <div class="image-section">
         <img src="profile.jpg" alt="Johnrey">
@@ -32,6 +33,7 @@
     </div>
   </div>
 
+  <!-- JavaScript for Menu Toggle -->
   <script>
     function toggleMenu() {
       document.querySelector('.navbar').classList.toggle('show');

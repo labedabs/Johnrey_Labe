@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="about.css">
+</head>
+<body>
+  <!-- Menu Toggle Button (appears on mobile) -->
+  <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+  <div class="main-container">
+    <!-- Header + Navigation -->
+    <div class="header">
+      <nav class="navbar">
+        <a href="#" class="active">MY PORTFOLIO</a>
+        <a href="contact.html">CONTACT US</a>
+        <a href="about.html">ABOUT</a>
+        <a href="index.html">HOME</a>
+      </nav>
+    </div>
+
+    <!-- Introduction Section -->
+    <div class="intro">
+      <div class="image-section">
+        <img src="profile.jpg" alt="Johnrey">
+      </div>
+      <div class="text-section">
+        <h1>Projects:</h1>
+        <p>Cashering System</p>
+        <p>Enrollment system</p>
+        <h1>Tech Stack</h1>
+        <img src="C++.png" alt="Johnrey">
+        <img src="sql.png" alt="Johnrey">
+        <img src="php.png" alt="Johnrey">
+    </div>
+
+    </div>
+  </div>
+
+  <!-- JavaScript for Menu Toggle -->
+  <script>
+    function toggleMenu() {
+      document.querySelector('.navbar').classList.toggle('show');
+    }
+  </script>
+</body>
+</html>
